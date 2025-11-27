@@ -1,0 +1,12 @@
+ <html>
+                    <body>
+                    <head>
+                    <h1>Data Submmited...</h1>
+                    <h1>Name: Adarash Puri</h1>
+                    </br>
+                    <h1>Email: rahulr30054@gmail.com</h1>
+                    </br>
+                    <h1>password: 123456787654321</h1>
+                    </head>
+                    </body>
+                    </html>
